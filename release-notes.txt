@@ -1,0 +1,5 @@
+EN:
+Welcome to Floovia: Color Pipes! Connect matching colors, fill every cell, and clear 250 puzzles across 5 difficulty packs. Includes hints, undo, stars, best times, English/Turkish language options, and offline play.
+
+TR:
+Floovia: Color Pipes'a hoş geldin! Aynı renkleri bağla, her hücreyi doldur ve 5 zorluk paketinde 250 bulmacayı tamamla. İpuçları, geri alma, yıldızlar, en iyi süreler, Türkçe/İngilizce dil seçenekleri ve çevrimdışı oynama içerir.
