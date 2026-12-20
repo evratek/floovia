@@ -1,0 +1,3 @@
+# app-ads.txt for Floovia: Color Pipes (package com.floovia.colorpipes)
+# Host this file at the ROOT of your developer website domain, e.g. https://evratek.github.io/app-ads.txt
+google.com, pub-9064094209057053, DIRECT, f08c47fec0942fa0
